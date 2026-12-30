@@ -21,6 +21,8 @@ Choose **Simulation → Run Demo Scenario** to see overheating detection, coolin
 
 Actual actuator commands are validated by deterministic application rules.
 
+**Project report:** [November 2026 project report (PDF)](docs/Smart-Cooling-Digital-Twin-Project-Report-Portfolio.pdf) — historical prototype development and initial hardware experiments.
+
 ## Dashboard preview
 
 [![Current dashboard in Simulation mode with cooling active and measured versus predicted temperature](docs/assets/dashboard-current.png)](https://maskini.github.io/model-based-smart-cooling-digital-twin/)
